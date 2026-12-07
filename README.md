@@ -1,7 +1,7 @@
 # EX-02-Cross-Platform-Prompting-Evaluating-Diverse-Techniques-in-AI-Powered-Text-Summarization
 
-#Name : Rakesh Kumar
-#Reg no : 212225060216
+# Name : Rakesh Kumar
+# Reg no : 212225060216
 
 ## AIM
 
